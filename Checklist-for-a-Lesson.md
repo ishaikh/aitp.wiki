@@ -26,6 +26,6 @@
 ## Once a class Material, Exercises and Homework are finalised:
 * make sure it is Peer Reviewed.
 
-This is a template for what a class should look like and include - https://github.com/Code-Your-Future/syllabus/blob/master/lesson-template.md
+This is a template for what a class should look like and include - https://github.com/ishaikh/aitp/wiki/Lesson-template
 
 This is a collaborative process (including this checklist) so please use the discussions to improve it.
